@@ -1,3 +1,5 @@
+# What to do before and after cloning this repo
+
 1. Set up a new Firebase app on Firebase.
 1. Add the Firebase app name to `firebase.json`.
 1. Set up a new GitHub repo with the app's `firebaseapp.com` URL as the description.

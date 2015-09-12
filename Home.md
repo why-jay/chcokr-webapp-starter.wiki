@@ -1,4 +1,4 @@
-# What to do before and after cloning this repo
+### What to do before and after cloning this repo
 
 1. Set up a new Firebase app on Firebase.
 1. Add the Firebase app name to `firebase.json`.

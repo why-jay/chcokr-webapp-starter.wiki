@@ -9,5 +9,6 @@
 1. Add `name` to `package.json`.
 1. Add the Firebase app name to `firebase.json`.
 1. Edit the badge URLs on `README`
+1. Change title on `README`.
 1. Make an initial commit.
 1. Add the GitHub remote, and push the initial commit

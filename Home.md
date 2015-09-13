@@ -6,7 +6,7 @@
 1. Set environment variables `FIREBASE_EMAIL` and `FIREBASE_PASSWORD` on Travis.
 1. **Clone this repo.** `git clone https://github.com/chcokr/chcokr-webapp-starter.git <new_repo_directory>`
 1. Re-init Git. `rm -rf .git && git init`
-1. Add `name`, `description`, `package` to `package.json`.
+1. Add `name` to `package.json`.
 1. Add the Firebase app name to `firebase.json`.
 1. Edit the badge URLs on `README`
 1. Make an initial commit.

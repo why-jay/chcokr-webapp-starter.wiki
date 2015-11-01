@@ -8,7 +8,7 @@
 1. Make this repo a remote: `git remote add starter https://github.com/chcokr/chcokr-webapp-starter.git`
 1. Pull from the starter remote: `git pull starter master`
 1. Add `name` to `package.json`.
-1. Add the Firebase app name to `firebase.json`.
+1. Change the Firebase app name in `firebase.json`.
 1. Change title on `README`.
 1. Change document title in `App.jsx`.
 1. Update the badge URLs on `README`.

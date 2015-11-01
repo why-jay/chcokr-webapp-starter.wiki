@@ -11,7 +11,7 @@
 1. Add the Firebase app name to `firebase.json`.
 1. Change title on `README`.
 1. Change document title in `App.jsx`.
-1. Add some badges on `README`
+1. Update the badge URLs on `README`.
 1. Make an initial commit.
 1. Push the initial commit.
 1. (when you get a chance) Update the `favicon.ico`.

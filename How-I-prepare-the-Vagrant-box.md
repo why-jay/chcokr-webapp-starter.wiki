@@ -1,4 +1,6 @@
-I use the following script to prepare the Vagrant box published on Atlas.
+First of all, I `vagrant up` a `ubuntu/trusty64` box.
+
+Then I use the following script to prepare the Vagrant box.
 
 ```Bash
 curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -

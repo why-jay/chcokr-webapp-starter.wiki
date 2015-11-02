@@ -36,6 +36,8 @@ Then I run the following script to clean out the box
 ([thanks](https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one#make-the-box-as-small-as-possible)):
 
 ```Bash
+sudo rm -rf /app/dist
+sudo rm -rf /app/node_modules
 sudo apt-get clean
 sudo npm cache clean
 sudo dd if=/dev/zero of=/EMPTY bs=1M

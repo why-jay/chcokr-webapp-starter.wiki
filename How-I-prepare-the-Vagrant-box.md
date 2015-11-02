@@ -42,4 +42,10 @@ sudo npm cache clean
 history -c
 ```
 
-Then I capture the box using `vagrant package` and publish on Atlas.
+Then I capture the box using `vagrant package`, and `vagrant destroy` the current VM.
+
+Then I `vagrant up` using this repository's `Vagrantfile`, and `vagrant ssh` into the new VM.
+
+Then I really, really make sure I can run `npm start` and `npm run build` inside `/app`.
+
+Then I `exit` from the box, and publish the box on Atlas.

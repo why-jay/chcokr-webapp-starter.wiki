@@ -39,7 +39,7 @@ sudo rm -rf /app/dist
 sudo rm -rf /app/node_modules
 sudo apt-get clean
 sudo npm cache clean
-cat /dev/null > ~/.bash_history && history -c
+history -c
 ```
 
 Then I capture the box using `vagrant package` and publish on Atlas.

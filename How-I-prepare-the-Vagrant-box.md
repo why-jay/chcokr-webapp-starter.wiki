@@ -1,13 +1,13 @@
 I do the following every time I bump the version of this repository.
 
-First of all, I `vagrant up` a `ubuntu/trusty64` box inside this repository, with the following Vagrantfile:
+First of all, I `vagrant up` the following `Vagrantfile` inside this repository:
 
 ```Ruby
 Vagrant.configure(2) do |config|
 
-  Vagrant.require_version ">= 1.7.4"
+  Vagrant.require_version ">= 1.7.4" # I'm too lazy to support below what I use.
 
-  config.vm.box = "ubuntu/trusty64"
+  config.vm.box = "ubuntu/trusty64" # This is the base box.
 
   config.vm.synced_folder ".", "/app"
 
@@ -21,13 +21,10 @@ end
 Then I use the following script to prepare the Vagrant box:
 
 ```Bash
-curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -
-sudo add-apt-repository ppa:git-core/ppa -y
+curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash - # Node 4.x doesn't seem to work yet.
 sudo apt-get update
-sudo apt-get install g++ git nodejs -y
-sudo npm install -g npm
-cd /app
-sudo npm install
+sudo npm install -g npm # Install the latest version of npm.
+cd /app && sudo npm install # Install all the local dependencies.
 ```
 
 Then I make sure `npm start` and `npm run build` work. Sometimes these don't work immediately for weird reasons, but I eventually make them work.

@@ -28,6 +28,7 @@ Then I run the following script to clean out the box
 
 ```Bash
 sudo apt-get clean
+sudo npm cache clean
 sudo dd if=/dev/zero of=/EMPTY bs=1M
 sudo rm -f /EMPTY
 cat /dev/null > ~/.bash_history && history -c

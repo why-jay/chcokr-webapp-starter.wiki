@@ -21,7 +21,7 @@ sudo npm install -g npm # Install the latest version of npm.
 cd /app && sudo npm install # Install all the local dependencies.
 ```
 
-Then I make sure `npm start` and `npm run build` work. Sometimes these don't work immediately for weird reasons, but I eventually make them work.
+Then I make sure `npm start` and `npm run build` work. Sometimes these don't work immediately for weird reasons, but I eventually make them work somehow.
 
 Then I run the following script to clean out the box
 ([thanks](https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one#make-the-box-as-small-as-possible)):

@@ -17,6 +17,7 @@ Then, inside the box (`vagrant ssh`), I use the following script to prepare it:
 ```Bash
 curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash - # Node 4.x doesn't seem to work yet.
 sudo apt-get update
+sudo apt-get install -y g++ nodejs # g++ is needed for one of the package.json dependencies
 sudo npm install -g npm # Install the latest version of npm.
 cd /app && sudo npm install # Install all the local dependencies.
 ```

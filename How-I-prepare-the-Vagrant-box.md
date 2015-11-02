@@ -1,6 +1,22 @@
 I do the following every time I bump the version of this repository.
 
-First of all, I `vagrant up` a `ubuntu/trusty64` box inside this repository.
+First of all, I `vagrant up` a `ubuntu/trusty64` box inside this repository, with the following Vagrantfile:
+
+```Ruby
+Vagrant.configure(2) do |config|
+
+  Vagrant.require_version ">= 1.7.4"
+
+  config.vm.box = "ubuntu/trusty64"
+
+  config.vm.synced_folder ".", "/app"
+
+  config.vm.provider "virtualbox" do |vb|
+    vb.memory = "2048" # npm install seems to require a bit of RAM.
+  end
+
+end
+```
 
 Then I use the following script to prepare the Vagrant box:
 

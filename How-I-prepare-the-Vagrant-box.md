@@ -1,3 +1,5 @@
+I do the following every time there is a change to the dependencies in `package.json`.
+
 First of all, I `vagrant up` a `ubuntu/trusty64` box.
 
 Then I use the following script to prepare the Vagrant box.

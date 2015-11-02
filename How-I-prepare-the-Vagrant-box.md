@@ -8,7 +8,7 @@ sudo apt-get upgrade
 sudo apt-get install g++ git nodejs -y
 sudo npm install -g npm
 cd /app
-npm install
+sudo npm install
 ```
 
 Then I make sure `npm start` and `npm run build` work, and publish on Atlas.

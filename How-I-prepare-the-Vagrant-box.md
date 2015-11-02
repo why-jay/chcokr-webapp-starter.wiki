@@ -51,3 +51,5 @@ Then I `vagrant up` using this repository's `Vagrantfile` (with the box name set
 Then I really, really make sure I can run `npm start` and `npm run build` inside `/app`.
 
 Then I `exit` from the box, and publish the box on Atlas.
+
+Then I update this repo's `README` to the right starter version, along with the ubuntu, node.js and npm version updates.

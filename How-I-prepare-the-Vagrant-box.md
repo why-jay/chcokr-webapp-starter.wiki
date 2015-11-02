@@ -17,7 +17,7 @@ sudo npm install
 Then I make sure `npm start` and `npm run build` work. Sometimes these don't work immediately for weird reasons, but I eventually make them work.
 
 Then I run the following script to clean out the box
-([thanks](https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one):
+([thanks](https://scotch.io/tutorials/how-to-create-a-vagrant-base-box-from-an-existing-one#make-the-box-as-small-as-possible)):
 
 ```Bash
 sudo apt-get clean

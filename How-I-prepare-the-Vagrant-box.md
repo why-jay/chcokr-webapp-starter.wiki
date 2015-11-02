@@ -19,6 +19,7 @@ curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash - # Node 4.x doesn't 
 sudo apt-get update
 sudo apt-get install -y g++ nodejs # g++ is needed for one of the package.json dependencies
 sudo npm install -g npm # Install the latest version of npm.
+rm -rf /app/node_modules # Disregard any existing local dependencies.
 cd /app && sudo npm install # Install all the local dependencies.
 ```
 

@@ -12,7 +12,7 @@ Vagrant.configure(2) do |config|
 end
 ```
 
-Then, inside the box, I use the following script to prepare it:
+Then, inside the box (`vagrant ssh`), I use the following script to prepare it:
 
 ```Bash
 curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash - # Node 4.x doesn't seem to work yet.

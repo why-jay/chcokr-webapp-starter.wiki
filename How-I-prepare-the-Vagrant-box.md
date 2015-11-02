@@ -22,7 +22,7 @@ sudo npm install -g npm # Install the latest version of npm.
 cd /app && sudo npm install # Install all the local dependencies.
 ```
 
-Then I make sure `npm start` and `npm run build` work. Sometimes these don't work immediately for weird reasons, but I eventually make them work somehow.
+Then I make sure `npm start` and `npm run build` work inside `/app`. Sometimes these don't work immediately for weird reasons, but I eventually make them work somehow.
 
 At this point `/app/node_modules` is in an ideal state. But since `/app` is a synced folder and whatnot, `vagrant package` (which will be used below) will not capture the contents of `/app/node_modules`. So we move it to `/chcokr-node-modules`, which this repository's Vagrant file will move back into `/app`.
 

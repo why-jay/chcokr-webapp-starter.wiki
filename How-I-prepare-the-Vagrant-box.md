@@ -36,11 +36,11 @@ sudo mv /app/node_modules/* /chcokr-node-modules/
 Then I run the following script to clean out the box:
 
 ```Bash
+history -c
 sudo rm -rf /app/dist
 sudo rm -rf /app/node_modules
 sudo apt-get clean
 sudo npm cache clean
-history -c
 ```
 
 Then I capture the box using `vagrant package`, and `vagrant destroy` the current VM.

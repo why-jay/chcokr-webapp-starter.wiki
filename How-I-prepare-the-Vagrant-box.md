@@ -28,6 +28,7 @@ Then I make sure `npm start` and `npm run build` work inside `/app`. Sometimes t
 At this point `/app/node_modules` is in an ideal state. But since `/app` is a synced folder and whatnot, `vagrant package` (which will be used below) will not capture the contents of `/app/node_modules`. So we move it to `/chcokr-node-modules`, which this repository's Vagrant file will move back into `/app/node_modules`.
 
 ```Bash
+sudo rm -rf /chcokr-node-modules
 sudo mkdir /chcokr-node-modules
 shopt -s dotglob # This makes `*` include dotfiles.
 sudo mv /app/node_modules/* /chcokr-node-modules/

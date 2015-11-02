@@ -4,17 +4,11 @@ First of all, I `vagrant up` the following `Vagrantfile` inside this repository:
 
 ```Ruby
 Vagrant.configure(2) do |config|
-
-  Vagrant.require_version ">= 1.7.4" # I'm too lazy to support below what I use.
-
   config.vm.box = "ubuntu/trusty64" # This is the base box.
-
   config.vm.synced_folder ".", "/app"
-
   config.vm.provider "virtualbox" do |vb|
     vb.memory = "2048" # npm install seems to require a bit of RAM.
   end
-
 end
 ```
 

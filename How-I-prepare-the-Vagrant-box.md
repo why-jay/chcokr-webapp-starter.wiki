@@ -46,7 +46,7 @@ sudo npm cache clean
 
 Then I capture the box using `vagrant package`, and `vagrant destroy` the current VM.
 
-Then I `vagrant up` using this repository's `Vagrantfile` (with the box name set to the new box obtained just now), and `vagrant ssh` into the new VM.
+Then I `vagrant up` using this repository's `Vagrantfile` (with the box name set to the new box obtained just now - using `vagrant box add`), and `vagrant ssh` into the new VM.
 
 Then I really, really make sure I can run `npm start` and `npm run build` inside `/app`.
 

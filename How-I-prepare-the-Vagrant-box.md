@@ -46,6 +46,7 @@ sudo rm -rf /app/dist
 sudo rm -rf /app/node_modules
 sudo apt-get clean
 sudo npm cache clean
+
 ```
 
 Then I capture the box using `vagrant package`, and `vagrant destroy` the current VM.

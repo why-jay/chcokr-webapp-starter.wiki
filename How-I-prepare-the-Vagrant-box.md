@@ -9,6 +9,10 @@ Vagrant.configure(2) do |config|
   config.vm.provider "virtualbox" do |vb|
     vb.memory = "2048" # npm install seems to require a bit of RAM.
   end
+
+  # Without this `vagrant ssh` using private key won't work.
+  # See https://github.com/mitchellh/vagrant/issues/5186
+  config.ssh.insert_key = false
 end
 ```
 

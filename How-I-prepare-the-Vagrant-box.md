@@ -70,4 +70,4 @@ Then I really, really make sure I can run `npm start` and `npm run build` inside
 
 Then I `exit` from the box, and publish the box on Atlas.
 
-Then I update this repo's `README` to the right starter version, along with the ubuntu, node.js and npm version updates.
+Then I update this repo's `README` and `Vagrantfile` to the right starter version. I also make sure the ubuntu, node.js and npm versions are correct.

@@ -41,10 +41,10 @@ sudo mv /app/node_modules/* /chcokr-node-modules/
 Then I run the following script, which will ensure that the simple `vagrant ssh` command using default SSH key will work without an issue (see https://github.com/mitchellh/vagrant/issues/5186):
 
 ```Bash
-wget https://raw.githubusercontent.com/mitchellh/vagrant/master/keys/vagrant.pub -O .ssh/authorized_keys
-chmod 700 .ssh
-chmod 600 .ssh/authorized_keys
-chown -R vagrant:vagrant .ssh
+wget https://raw.githubusercontent.com/mitchellh/vagrant/master/keys/vagrant.pub -O ~/.ssh/authorized_keys
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+chown -R vagrant:vagrant ~/.ssh
 ```
 
 Then I run the following script to clean out the box:
